@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    text-align: center;
+    background-color: #f0f8ff;
+}
+
+header {
+    background-color: #0077b6;
+    color: white;
+    padding: 20px;
+}
+
+.carrossel img {
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.destinos {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+footer {
+    background-color: #0077b6;
+    color: white;
+    padding: 10px;
+}
